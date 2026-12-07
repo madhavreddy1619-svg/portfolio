@@ -17,10 +17,9 @@ export const projects: Project[] = [
     valueProp:
       "Shoppers type goals, not product names. Smart Search tells the two apart and turns “conference room setup for 10” into a guided, category-by-category shopping list, while “coffee” stays a normal search.",
     repo: `${GH}/smart-search`,
-    codeBranch: "feature/multi-llm",
-    branchNote:
-      "The multi-LLM architecture, evaluation harness and security tests described here live on the feature/multi-llm branch.",
-    status: "Working local prototype, validated against 14 PRD acceptance queries",
+    codeBranch: "master",
+    live: "https://smart-search-ten.vercel.app/",
+    status: "Live on Vercel (React + FastAPI + Postgres), validated against 14 PRD acceptance queries",
     stack: [
       "Python",
       "FastAPI",
@@ -253,12 +252,12 @@ export const projects: Project[] = [
         id: "limitations",
         title: "Current limitations",
         bullets: [
-          "Prototype: local only, no deployed demo, small seeded catalog.",
+          "Demo scale: small seeded catalog on free-tier Vercel and Neon, so the first search after a quiet spell is slower.",
           "Evaluation set is 10 queries, enough to compare providers, too small to claim general accuracy.",
           "PRD acceptance checks are manual, not yet automated in CI.",
           "Providers are tried sequentially; no circuit breaker or health caching, so a slow primary adds its full timeout.",
           "Ranking is keyword-weighted heuristics, not learned relevance.",
-          "No auth, rate limiting, observability stack or caching.",
+          "No auth, observability stack or caching. The public demo has only a per-visitor rate limit and a daily LLM call cap, after which it answers with rules alone.",
         ],
       },
       {
