@@ -354,7 +354,8 @@ export const projects: Project[] = [
       "A signup returns instantly while a separate worker turns the event into a notification, with acknowledgements, retries and idempotency so events are neither lost nor duplicated.",
     repo: `${GH}/realtime-notification-service`,
     codeBranch: "main",
-    status: "Multi-service project, Docker Compose",
+    live: "https://realtime-notification-service.vercel.app/",
+    status: "Live on Vercel, also runs as a multi-service Docker Compose project",
     stack: ["Node.js", "Express", "Python", "FastAPI", "Redis Streams", "PostgreSQL", "Docker Compose"],
     highlights: [
       "Node.js producer, Python consumer: two languages, one event contract",
