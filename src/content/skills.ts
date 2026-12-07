@@ -22,6 +22,8 @@ export const skillGroups: SkillGroup[] = [
       { name: "Prompt-injection guardrails", evidence: [p("smart-search")] },
       { name: "Prompt engineering", evidence: [p("smart-search")] },
       { name: "Rule + LLM hybrid routing", evidence: [p("smart-search")] },
+      { name: "Retrieval-augmented generation (RAG)", evidence: [w("Gap Inc.")] },
+      { name: "Vector embeddings & Pinecone retrieval", evidence: [w("Gap Inc.")] },
     ],
   },
   {
@@ -91,4 +93,4 @@ export const skillGroups: SkillGroup[] = [
 ];
 
 /** Technologies you are actively learning. Only list what you'd be comfortable discussing as "learning". */
-export const learning: string[] = [];
+export const learning: string[] = ["Amazon Bedrock"];

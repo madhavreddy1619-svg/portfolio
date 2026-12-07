@@ -24,3 +24,9 @@
 - [ ] Remove the phone number from the public resume PDF, or accept it being public.
 - [ ] Check LinkedIn titles and dates match the resume.
 - [ ] Add graduation years in `education.ts` if you want them shown.
+
+## Resume update (Dec 7, 2026)
+- Experience, skills and the downloadable PDF now follow `Madhav_Reddy_Deloitte_Resume_Portfolio.docx`.
+- Gap RAG / Pinecone work is described as contributions to an existing assistant, as the resume words it.
+- In the site's PDF copy, the resume's "Portfolio" link was changed from a per-deployment Vercel URL to the production URL.
+- The resume's LinkedIn link (`madhav-reddy-gundaram-123360394`) differs from the one on the site (`madhav-g-123360394`). LinkedIn blocks automated checks, so the site still uses the link that was provided earlier.
