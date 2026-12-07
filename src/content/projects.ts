@@ -284,7 +284,8 @@ export const projects: Project[] = [
       "An API that takes a loan application, runs it through a trained model, returns an eligibility score and decision, and keeps a versioned history of every prediction.",
     repo: `${GH}/loan-eligibility-scoring-api`,
     codeBranch: "main",
-    status: "Demonstration project, containerized with Docker",
+    live: "https://loan-eligibility-scoring-api.vercel.app/docs",
+    status: "Live on Vercel with interactive API docs, also containerized with Docker",
     disclaimer:
       "Trained on synthetic data for learning purposes. It is not a lending system and must not be used for real financial decisions.",
     stack: ["Python", "FastAPI", "Pydantic", "scikit-learn", "Pandas", "NumPy", "SQLAlchemy", "PostgreSQL", "Docker", "pytest"],
