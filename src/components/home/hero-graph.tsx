@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { ArrowRight } from "lucide-react";
 import type { DiagramNode } from "@/content/types";
 import { DiagramSvg } from "../diagram-svg";
