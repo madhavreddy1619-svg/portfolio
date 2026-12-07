@@ -2,7 +2,6 @@
   GitHub profile README.
   To use it: create a public repository named exactly `madhavreddy1619-svg`,
   add this file as README.md, and it appears at the top of your GitHub profile.
-  Replace PORTFOLIO_URL once the site is deployed.
 -->
 
 ### Hi, I'm Madhav 👋
@@ -18,10 +17,10 @@ I build web applications end to end (React, TypeScript, Node.js, Python/FastAPI,
 
 | Project | What it shows |
 | --- | --- |
-| **[Smart Search](https://github.com/madhavreddy1619-svg/smart-search)** · [case study](PORTFOLIO_URL/projects/smart-search) | Intent-aware e-commerce search. Rules first, LLM when needed. OpenAI → Claude failover, strict JSON-schema outputs, output validation, prompt-injection handling, provider evaluation (accuracy, latency, tokens, cost). *Multi-LLM work on the `feature/multi-llm` branch.* |
-| **[Loan Eligibility Scoring API](https://github.com/madhavreddy1619-svg/loan-eligibility-scoring-api)** · [case study](PORTFOLIO_URL/projects/loan-eligibility-scoring-api) | Serving a scikit-learn pipeline with FastAPI: validated inputs, persisted and versioned predictions, PostgreSQL, Docker. Demo on synthetic data. |
-| **[Real-Time Notification Service](https://github.com/madhavreddy1619-svg/realtime-notification-service)** · [case study](PORTFOLIO_URL/projects/realtime-notification-service) | Event-driven Node.js → Redis Streams → Python worker, with consumer groups, XACK after persistence, idempotency and retries. |
-| **[Photo & Video Sharing API](https://github.com/madhavreddy1619-svg/photo-video-sharing-api)** · [case study](PORTFOLIO_URL/projects/photo-video-sharing-api) | FastAPI + Supabase uploads with type allow-list, size-capped chunked reads, UUID names and compensating cleanup. |
+| **[Smart Search](https://github.com/madhavreddy1619-svg/smart-search)** · [case study](https://portfolio-kappa-ashen-81.vercel.app/projects/smart-search) | Intent-aware e-commerce search. Rules first, LLM when needed. OpenAI → Claude failover, strict JSON-schema outputs, output validation, prompt-injection handling, provider evaluation (accuracy, latency, tokens, cost). *Multi-LLM work on the `feature/multi-llm` branch.* |
+| **[Loan Eligibility Scoring API](https://github.com/madhavreddy1619-svg/loan-eligibility-scoring-api)** · [case study](https://portfolio-kappa-ashen-81.vercel.app/projects/loan-eligibility-scoring-api) | Serving a scikit-learn pipeline with FastAPI: validated inputs, persisted and versioned predictions, PostgreSQL, Docker. Demo on synthetic data. |
+| **[Real-Time Notification Service](https://github.com/madhavreddy1619-svg/realtime-notification-service)** · [case study](https://portfolio-kappa-ashen-81.vercel.app/projects/realtime-notification-service) | Event-driven Node.js → Redis Streams → Python worker, with consumer groups, XACK after persistence, idempotency and retries. |
+| **[Photo & Video Sharing API](https://github.com/madhavreddy1619-svg/photo-video-sharing-api)** · [case study](https://portfolio-kappa-ashen-81.vercel.app/projects/photo-video-sharing-api) | FastAPI + Supabase uploads with type allow-list, size-capped chunked reads, UUID names and compensating cleanup. |
 
 #### Stack I use
 
@@ -33,4 +32,4 @@ I build web applications end to end (React, TypeScript, Node.js, Python/FastAPI,
 
 #### Elsewhere
 
-[Portfolio](PORTFOLIO_URL) · [LinkedIn](https://www.linkedin.com/in/madhav-g-123360394/) · [Resume](PORTFOLIO_URL/resume/Madhav-Reddy-Gundaram-Resume.pdf)
+[Portfolio](https://portfolio-kappa-ashen-81.vercel.app) · [LinkedIn](https://www.linkedin.com/in/madhav-g-123360394/) · [Resume](https://portfolio-kappa-ashen-81.vercel.app/resume/Madhav-Reddy-Gundaram-Resume.pdf)
