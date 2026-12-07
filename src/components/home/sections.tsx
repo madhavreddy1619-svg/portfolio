@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { ArrowRight, ArrowUpRight, Award, Download, GraduationCap, Mail, MapPin } from "lucide-react";
 import { site } from "@/content/site";
 import { careerFacts, experience } from "@/content/experience";

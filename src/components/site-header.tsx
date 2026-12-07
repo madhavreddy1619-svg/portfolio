@@ -1,10 +1,11 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/site-link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Download, Menu, X } from "lucide-react";
 import { site } from "@/content/site";
+import { route } from "@/lib/route";
 import { GitHubIcon, LinkedInIcon } from "./icons";
 import { ThemeToggle } from "./theme";
 
@@ -53,7 +54,7 @@ export function SiteHeader() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  const href = (id: string) => (onHome ? `#${id}` : `/#${id}`);
+  const href = (id: string) => (onHome ? `#${id}` : route(`/#${id}`));
 
   return (
     <header

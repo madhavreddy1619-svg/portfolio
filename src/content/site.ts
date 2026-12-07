@@ -1,4 +1,5 @@
 import type { SiteConfig } from "./types";
+import { route } from "@/lib/route";
 
 const url = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, "");
 
@@ -25,7 +26,7 @@ export const site: SiteConfig = {
   linkedin: "https://www.linkedin.com/in/madhav-g-123360394/",
   email: "madhavreddy1619@gmail.com",
   // Replace the PDF in public/resume/ when your resume changes. Note: it includes your phone number.
-  resume: "/resume/Madhav-Reddy-Gundaram-Resume.pdf",
+  resume: route("/resume/Madhav-Reddy-Gundaram-Resume.pdf"),
   description:
     "Madhav Reddy Gundaram — Software Engineer in Greater Boston building Generative AI and LLM applications, full-stack products, and backend systems. Case studies: multi-LLM intent search with provider failover, ML scoring API, event-driven notifications.",
   keywords: [
