@@ -1,0 +1,170 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ─── Design tokens ────────────────────────────────────────────────────────
+   Dark is the default. Light is a deliberate second palette, not an inversion.
+   Accent is used sparingly: links, focus, the active path in diagrams. */
+:root {
+  --bg: #fafaf9;
+  --bg-elev: #ffffff;
+  --bg-sunken: #f3f3f1;
+  --line: rgb(17 17 19 / 0.09);
+  --line-strong: rgb(17 17 19 / 0.16);
+  --fg: #111113;
+  --fg-muted: #5b5d63;
+  --fg-subtle: #686b72;
+  --accent: #2f5bd3;
+  --accent-soft: rgb(47 91 211 / 0.1);
+  --accent-fg: #ffffff;
+  --ok: #0f7a3b;
+  --warn: #9a5b00;
+  --bad: #b42318;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --glow-1: rgb(47 91 211 / 0.08);
+  --glow-2: rgb(244 114 48 / 0.05);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0a0a0b;
+  --bg-elev: #111113;
+  --bg-sunken: #0d0d0f;
+  --line: rgb(255 255 255 / 0.07);
+  --line-strong: rgb(255 255 255 / 0.14);
+  --fg: #ededef;
+  --fg-muted: #a1a3aa;
+  --fg-subtle: #80838b;
+  --accent: #8fb0ff;
+  --accent-soft: rgb(143 176 255 / 0.12);
+  --accent-fg: #0a0a0b;
+  --ok: #4ade80;
+  --warn: #fbbf24;
+  --bad: #f87171;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --glow-1: rgb(110 150 255 / 0.1);
+  --glow-2: rgb(231 102 36 / 0.05);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-elev: var(--bg-elev);
+  --color-sunken: var(--bg-sunken);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--fg);
+  --color-muted: var(--fg-muted);
+  --color-subtle: var(--fg-subtle);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-fg: var(--accent-fg);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+  --color-series-1: var(--series-1);
+  --color-series-2: var(--series-2);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--fg);
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@utility container-page {
+  @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+}
+@utility eyebrow {
+  @apply font-mono text-[0.7rem] font-medium tracking-[0.14em] text-subtle uppercase;
+}
+@utility card {
+  @apply rounded-2xl border border-line bg-elev;
+}
+@utility chip {
+  @apply inline-flex items-center rounded-full border border-line px-2.5 py-0.5 font-mono text-[0.72rem] text-muted;
+}
+@utility link {
+  @apply text-accent underline decoration-accent/30 underline-offset-4 transition-colors hover:decoration-accent;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition-[background-color,border-color,color,transform,opacity] duration-200 active:scale-[0.98];
+}
+@utility btn-primary {
+  @apply btn bg-fg text-bg hover:opacity-90;
+}
+@utility btn-secondary {
+  @apply btn border border-line-strong text-fg hover:border-fg/40 hover:bg-fg/[0.04];
+}
+.prose-tight p + p {
+  margin-top: 0.75rem;
+}
+
+/* Subtle top lighting. Pure CSS, no images. */
+.page-glow {
+  background:
+    radial-gradient(60rem 30rem at 15% -10%, var(--glow-1), transparent 60%),
+    radial-gradient(40rem 24rem at 90% 0%, var(--glow-2), transparent 60%);
+}
+
+.grid-fade {
+  background-image:
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 0%, black 20%, transparent 70%);
+}
+
+/* Diagram edge animation (disabled under reduced motion by the base rule above). */
+@keyframes dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+.edge-active {
+  stroke-dasharray: 6 6;
+  animation: dash 0.8s linear infinite;
+}
+
+/* View transitions between routes where supported. */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 180ms;
+}
