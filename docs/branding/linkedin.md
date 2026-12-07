@@ -28,7 +28,7 @@ Why: recruiters search titles (“Software Engineer”, “LLM”, “Full Stack
 >
 > Other projects: an ML scoring API (FastAPI, scikit-learn, PostgreSQL, Docker), an event-driven notification service (Node.js, Python, Redis Streams consumer groups), and a media upload API with size-capped chunked reads and storage cleanup.
 >
-> I'm looking for Generative AI, LLM, backend and full-stack engineering roles. Case studies, architecture diagrams and evaluation results: [your portfolio URL]
+> I'm looking for Generative AI, LLM, backend and full-stack engineering roles. Case studies, architecture diagrams and evaluation results: https://portfolio-kappa-ashen-81.vercel.app
 >
 > M.S. Computer Science & IT, Sacred Heart University (GPA 3.80) · Greater Boston, MA
 
