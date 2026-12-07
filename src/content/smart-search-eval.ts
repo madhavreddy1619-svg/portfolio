@@ -1,5 +1,5 @@
 /**
- * Verbatim from smart-search@feature/multi-llm:
+ * Verbatim from smart-search@master:
  *   backend/evaluation_summary.json
  *   backend/evaluation_results.csv
  * Do not edit numbers by hand; regenerate from the repository.

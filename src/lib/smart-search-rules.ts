@@ -1,5 +1,5 @@
 /**
- * TypeScript port of the deterministic rules layer from smart-search@feature/multi-llm:
+ * TypeScript port of the deterministic rules layer from smart-search@master:
  *   backend/app/services/{query_parser, goal_patterns, brand_patterns, product_patterns,
  *                         shopper_detector, business_detector, search_query_generator}.py
  *   backend/app/services/intent_classifier.py :: classify_with_rules

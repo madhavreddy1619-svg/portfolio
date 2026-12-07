@@ -12,15 +12,15 @@
 ## Decisions made on your behalf
 
 1. **Gap Inc. wording.** The resume says “designed… scalable backend services”. Your brief asked not to imply you built Gap's core systems from scratch, so the site says *build and maintain*, *develop*, *integrate* and frames the work as on “existing retail applications”. Every bullet still comes from the resume.
-2. **Smart Search** is described from the `feature/multi-llm` branch, which is where the multi-LLM, evaluation and security code lives. The page says so and links to that branch.
+2. **Smart Search**: the multi-LLM, evaluation and security work has been merged into `master`, and the case study's code links point there.
 3. **Skills not on the resume or in any repo** (Kafka, Flask, Postman) were left out. Add them to `learning` in `skills.ts` if you'd like them shown as “currently learning”.
 4. **Contact:** email shown (it's on your resume). Phone number not shown on the site.
-5. **Live demos:** none of the projects has a public deployment, so no “Live demo” buttons appear. The loan API README mentions an AWS EC2 deployment, but no URL is public, so it isn't linked.
+5. **Live demos:** Smart Search is live at https://smart-search-ten.vercel.app/ and has a “Live demo” button. The other projects have no public deployment, so they show no button. The loan API README mentions an AWS EC2 deployment, but no URL is public, so it isn't linked.
 6. **Insights:** no articles are published. `/insights` lists planned topics and a template is ready.
 
 ## Recommended before sharing widely
 
-- [ ] Merge `feature/multi-llm` into Smart Search `master` and update its README, so GitHub matches the case study.
+- [x] Merge `feature/multi-llm` into Smart Search `master`, so GitHub matches the case study.
 - [ ] Remove the phone number from the public resume PDF, or accept it being public.
 - [ ] Check LinkedIn titles and dates match the resume.
 - [ ] Add graduation years in `education.ts` if you want them shown.
