@@ -33,7 +33,7 @@ The page, sitemap entry, metadata and home-page card are generated automatically
 
 ## If the Smart Search branch is merged
 
-The case study links code to `feature/multi-llm`. After merging into `master`, change `codeBranch` and remove `branchNote` for Smart Search in `projects.ts`. Also update the classifier port in `src/lib/smart-search-rules.ts` if the rules change; the header comment lists the source files.
+The case study links code to Smart Search's `master` branch (the multi-LLM work is merged), and its Live demo button points to https://smart-search-ten.vercel.app/. Update the classifier port in `src/lib/smart-search-rules.ts` if the rules change; the header comment lists the source files.
 
 ## Design tokens
 
