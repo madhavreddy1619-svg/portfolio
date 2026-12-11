@@ -19,7 +19,7 @@ export const projects: Project[] = [
     repo: `${GH}/smart-search`,
     codeBranch: "master",
     live: "https://smart-search-ten.vercel.app/",
-    status: "Public demo on Vercel; also deployed on AWS EC2 with Docker Compose behind Nginx. Validated against 14 PRD acceptance queries",
+    status: "Live on Vercel (React + FastAPI + Postgres), validated against 14 PRD acceptance queries",
     stack: [
       "Python",
       "FastAPI",
@@ -30,9 +30,6 @@ export const projects: Project[] = [
       "SQLAlchemy",
       "React",
       "Vite",
-      "Docker Compose",
-      "Nginx",
-      "AWS EC2",
     ],
     highlights: [
       "Rules first, LLM only when rules can’t decide",
@@ -288,10 +285,10 @@ export const projects: Project[] = [
     repo: `${GH}/loan-eligibility-scoring-api`,
     codeBranch: "main",
     live: "https://loan-eligibility-scoring-api.vercel.app/docs",
-    status: "Public demo on Vercel with interactive API docs; containerized with Docker and deployed on AWS EC2",
+    status: "Live on Vercel with interactive API docs, also containerized with Docker",
     disclaimer:
       "Trained on synthetic data for learning purposes. It is not a lending system and must not be used for real financial decisions.",
-    stack: ["Python", "FastAPI", "Pydantic", "scikit-learn", "Pandas", "NumPy", "SQLAlchemy", "PostgreSQL", "Docker", "AWS EC2", "pytest"],
+    stack: ["Python", "FastAPI", "Pydantic", "scikit-learn", "Pandas", "NumPy", "SQLAlchemy", "PostgreSQL", "Docker", "pytest"],
     highlights: [
       "Preprocessing and model saved as one scikit-learn pipeline",
       "Range-checked inputs (credit score 300–850, dependents 0–20…)",

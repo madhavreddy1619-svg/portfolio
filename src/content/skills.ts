@@ -83,9 +83,8 @@ export const skillGroups: SkillGroup[] = [
     domain: "Cloud, DevOps & Testing",
     summary: "Containerized, tested with pytest, shipped through CI/CD.",
     skills: [
-      { name: "Docker & Docker Compose", evidence: [w("Gap Inc."), p("loan-eligibility-scoring-api"), p("realtime-notification-service"), p("smart-search")] },
-      { name: "AWS EC2", evidence: [p("loan-eligibility-scoring-api"), p("smart-search")] },
-      { name: "Nginx reverse proxy", evidence: [p("smart-search")] },
+      { name: "Docker & Docker Compose", evidence: [w("Gap Inc."), p("loan-eligibility-scoring-api"), p("realtime-notification-service")] },
+      { name: "AWS EC2", evidence: [p("loan-eligibility-scoring-api")] },
       { name: "Git & GitHub", evidence: [w("Gap Inc."), w("Grafikos"), p("smart-search")] },
       { name: "pytest", evidence: [w("Gap Inc."), p("loan-eligibility-scoring-api")] },
       { name: "Debugging, root-cause analysis & production support", evidence: [w("Gap Inc."), w("Grafikos")] },
