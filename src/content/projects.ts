@@ -11,7 +11,7 @@ export const projects: Project[] = [
   // ───────────────────────────────────────────────────────────── Smart Search 2.0
   {
     slug: "smart-search",
-    name: "Smart Search 2.0",
+    name: "Smart Search 2.0 – AI-Powered Product Discovery",
     tagline: "Intent-aware e-commerce search with a multi-LLM layer and provider failover",
     kind: "Flagship",
     valueProp:
@@ -416,7 +416,7 @@ export const projects: Project[] = [
   // ───────────────────────────────────────────────────────────── Media API
   {
     slug: "photo-video-sharing-api",
-    name: "Photo & Video Sharing API",
+    name: "Photo & Video Sharing Application",
     tagline: "Validated, size-capped uploads to Supabase Storage with consistent cleanup",
     kind: "Featured",
     valueProp:
