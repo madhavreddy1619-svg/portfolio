@@ -6,12 +6,14 @@ export const education: EducationItem[] = [
     degree: "Master of Science, Computer Science & Information Technology",
     school: "Sacred Heart University",
     location: "Fairfield, CT",
+    period: "Dec 2025",
     detail: "GPA 3.80 / 4.00",
   },
   {
     degree: "Bachelor of Technology, Computer Science & Engineering",
     school: "St. Martin's Engineering College",
     location: "Hyderabad, India",
+    period: "Apr 2024",
   },
 ];
 

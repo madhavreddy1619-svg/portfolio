@@ -2,7 +2,7 @@ import type { ExperienceItem } from "./types";
 
 /**
  * Professional employment only. Independent projects live in projects.ts.
- * Source of truth: resume (Madhav_Reddy_Deloitte_Resume_Portfolio, Dec 2026).
+ * Source of truth: resume (Madhav_Reddy_Capgemini_Python_Final, Dec 2026).
  * Phrasing is deliberately scoped to contributions on existing systems.
  */
 export const experience: ExperienceItem[] = [
@@ -12,19 +12,17 @@ export const experience: ExperienceItem[] = [
     employmentType: "Contract",
     period: "Nov 2024 – Present",
     summary:
-      "Full-stack work on Gap’s existing retail web applications and Node.js services (catalog, inventory, pricing and orders), plus contributions to an LLM-powered customer-support assistant, alongside architects, QA and DevOps in an Agile team.",
+      "Python backend services, REST APIs and microservices behind Gap’s enterprise retail workflows (catalog, inventory, pricing and orders), working with architects, QA and DevOps in an Agile/Scrum team.",
     highlights: [
-      "Enhance responsive React/TypeScript retail UIs and update reusable components and shared front-end modules.",
-      "Update existing Node.js/Express REST APIs and event-oriented services for product catalog, inventory, pricing and order processing.",
-      "Refine front-end, backend and third-party API integrations, resolving data-exchange issues in cart, checkout and order-tracking flows.",
-      "Optimize SQL queries, indexes and stored procedures in PostgreSQL, MySQL and SQL Server; support MongoDB document workflows.",
-      "Improve server-side validation, error handling, authentication, authorization and role-based access control.",
-      "Contribute to enhancements of an LLM-powered customer-support assistant that uses retrieval-augmented generation (RAG) for FAQ resolution and self-service.",
-      "Work on document ingestion, chunking, vector embeddings and Pinecone retrieval that ground the assistant’s answers in knowledge-base passages.",
-      "Support its multi-stage workflow: query processing, vector search, response generation and human-in-the-loop escalation for unresolved inquiries.",
-      "Troubleshoot production issues from logs, write unit and integration tests, and support Jenkins/Docker CI/CD releases.",
+      "Enhance and maintain Python-based backend services and REST APIs supporting enterprise retail business workflows.",
+      "Update Node.js/Express REST APIs for catalog, inventory, pricing and orders; optimize SQL joins, indexes and stored procedures across PostgreSQL, MySQL and SQL Server.",
+      "Integrate Python services with PostgreSQL and existing microservices, improving JSON request/response handling, input validation and exception handling.",
+      "Write automated unit and integration tests with Python and pytest; support code reviews, Jenkins CI/CD builds and Docker releases.",
+      "Debug Python applications and resolve API integration failures and data inconsistencies using application logs and root-cause analysis.",
+      "Develop Python utility scripts for data validation, batch processing and operational automation, streamlining recurring support tasks.",
+      "Maintain React/TypeScript components and authentication and authorization workflows.",
     ],
-    stack: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "MySQL", "SQL Server", "MongoDB", "Jenkins", "Docker", "RAG", "Pinecone"],
+    stack: ["Python", "pytest", "Node.js", "Express", "PostgreSQL", "MySQL", "SQL Server", "React", "TypeScript", "Jenkins", "Docker"],
   },
   {
     company: "Grafikos",
@@ -32,22 +30,21 @@ export const experience: ExperienceItem[] = [
     period: "Aug 2022 – Aug 2024",
     location: "Chennai, India",
     summary:
-      "Built customer-facing single-page applications for client projects, from reusable React components to the Node.js/Express endpoints behind them.",
+      "Built Node.js/Express REST endpoints and React/TypeScript features across 10+ client-facing web applications, plus Python automation for release preparation.",
     highlights: [
-      "Built SPAs with React, TypeScript and JavaScript and reusable, responsive UI components.",
-      "Integrated REST APIs with Axios, handling async loading and error states, with React error boundaries for render failures.",
-      "Built and documented Node.js/Express REST endpoints supporting React front ends and third-party integrations.",
-      "Resolved 50+ production defects through API troubleshooting, root-cause analysis and regression testing.",
-      "Worked with product managers, designers and stakeholders on requirements, contributing to roughly 30% fewer client revision cycles.",
-      "Automated asset optimization and batch-processing tasks with Python scripts to simplify release preparation.",
+      "Built Node.js/Express REST endpoints and React/TypeScript features across 10+ client-facing web applications.",
+      "Developed Python automation scripts for asset optimization and batch processing, using internal REST APIs to streamline repeatable client release preparation.",
+      "Integrated backend REST APIs and JSON data contracts with client-facing web applications, handling API errors and asynchronous data fetching.",
+      "Resolved 50+ production defects through API troubleshooting, root-cause analysis, debugging and regression testing.",
+      "Wrote unit, integration and end-to-end tests; took part in Git-based code reviews, Agile delivery and release coordination.",
     ],
-    stack: ["React", "TypeScript", "JavaScript", "Node.js", "Express", "Axios", "Python", "Git"],
+    stack: ["React", "TypeScript", "Node.js", "Express", "Python", "REST APIs", "Git"],
   },
 ];
 
 /** Resume summary facts shown in the recruiter snapshot. */
 export const careerFacts = [
-  { value: "4+ yrs", label: "professional full-stack experience" },
-  { value: "10+", label: "production web applications delivered" },
+  { value: "4+ yrs", label: "professional software engineering experience" },
+  { value: "10+", label: "client-facing web applications delivered" },
   { value: "50+", label: "production defects resolved" },
 ];

@@ -29,11 +29,11 @@ export function Hero() {
         <div>
           <p className="inline-flex items-center gap-2 rounded-full border border-line bg-elev/60 px-3 py-1 text-xs text-muted">
             <span className="size-1.5 rounded-full bg-ok" aria-hidden />
-            Open to AI, LLM, backend & full-stack roles
+            Open to Python, backend & full-stack roles
           </p>
           <h1 className="mt-6 text-[2.4rem] leading-[1.05] font-semibold tracking-[-0.03em] text-balance sm:text-5xl lg:text-[3.3rem]">
-            Building Intelligent Software.{" "}
-            <span className="block text-muted">Engineering Reliable Systems.</span>
+            Reliable Python Backends.{" "}
+            <span className="block text-muted">Clean APIs. Practical AI.</span>
           </h1>
           <p className="mt-6 max-w-xl text-[1.02rem] leading-relaxed text-pretty text-muted">{site.intro}</p>
 
@@ -93,16 +93,17 @@ export function About() {
   return (
     <section id="about" className="container-page py-24">
       <div className="grid gap-12 lg:grid-cols-[1fr_1.4fr]">
-        <SectionHead eyebrow="About" title="A full-stack engineer who treats models as components, not magic." />
+        <SectionHead eyebrow="About" title="A Python backend engineer who builds for production, and treats models as components." />
         <div className="prose-tight space-y-4 text-[0.98rem] leading-relaxed text-muted">
           <p>
-            I’ve spent four years building web applications end to end. At Grafikos I built client-facing React and TypeScript apps and the
-            Node.js endpoints behind them. At Gap I work on existing retail systems, from React interfaces and Express services to SQL tuning
-            and production incidents. That work taught me most bugs live at the boundaries: between services, between data shapes, between
-            what an API promises and what it returns.
+            I’ve spent four years building enterprise applications, most of it on the backend. At Grafikos I built Node.js/Express endpoints
+            and React features across 10+ client apps, plus Python scripts that automated release preparation. At Gap I maintain Python
+            services and REST APIs behind retail workflows, write pytest suites, tune SQL across PostgreSQL, MySQL and SQL Server, and debug
+            production issues from the logs. That work taught me most bugs live at the boundaries: between services, between data shapes,
+            between what an API promises and what it returns.
           </p>
           <p>
-            That’s how I approach Generative AI. An LLM is one more service with an unreliable contract, so I build around it the way I’d build
+            That’s also how I approach Generative AI. An LLM is one more service with an unreliable contract, so I build around it the way I’d build
             around any dependency: <span className="text-fg">rules first</span> where the answer is known,{" "}
             <span className="text-fg">strict schemas</span> on what the model may return, <span className="text-fg">validation</span> before
             anything downstream trusts it, <span className="text-fg">failover</span> when a provider is down, and{" "}
@@ -110,7 +111,7 @@ export function About() {
           </p>
           <p>
             I learn by building small, complete systems and writing down what broke. When something fails I start from logs and reproduce it
-            before I change code. I’m looking for teams shipping AI features into real products, where that discipline matters.
+            before I change code. I’m looking for Python and backend teams shipping reliable services, AI features included, where that discipline matters.
           </p>
         </div>
       </div>
@@ -332,7 +333,7 @@ export function Contact() {
               <p className="eyebrow">Contact</p>
               <h2 className="mt-3 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">Let’s talk about what you’re building.</h2>
               <p className="mt-4 max-w-lg leading-relaxed text-muted">
-                I’m interested in Generative AI, LLM, backend and full-stack engineering roles. The fastest way to reach me is LinkedIn or email.
+                I’m interested in Python developer, backend and full-stack engineering roles, including AI-focused ones. The fastest way to reach me is LinkedIn or email.
               </p>
             </div>
             <ul className="space-y-2">
