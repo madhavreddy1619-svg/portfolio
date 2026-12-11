@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const dynamic = "force-static";
 
-export const alt = "Madhav Reddy Gundaram · Software Engineer, Generative AI & LLM Applications";
+export const alt = "Madhav Reddy Gundaram · Python Developer & Backend Engineer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -46,9 +46,9 @@ export default function TwitterImage() {
           <div style={{ fontSize: 26, color: "#a1a3aa" }}>Madhav Reddy Gundaram</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 64, fontWeight: 700, letterSpacing: -2, lineHeight: 1.05 }}>Building Intelligent Software.</div>
-          <div style={{ fontSize: 64, fontWeight: 700, letterSpacing: -2, lineHeight: 1.05, color: "#80838b" }}>Engineering Reliable Systems.</div>
-          <div style={{ fontSize: 26, color: "#a1a3aa", marginTop: 24 }}>Software Engineer · Generative AI & LLM Applications · Full-Stack & Backend</div>
+          <div style={{ fontSize: 64, fontWeight: 700, letterSpacing: -2, lineHeight: 1.05 }}>Reliable Python Backends.</div>
+          <div style={{ fontSize: 64, fontWeight: 700, letterSpacing: -2, lineHeight: 1.05, color: "#80838b" }}>Clean APIs. Practical AI.</div>
+          <div style={{ fontSize: 26, color: "#a1a3aa", marginTop: 24 }}>Python Developer · Backend · REST APIs · Microservices · AWS</div>
         </div>
         <div style={{ display: "flex", alignItems: "center" }}>
           <Node label="Rules engine" sub="deterministic" />

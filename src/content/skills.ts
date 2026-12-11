@@ -11,6 +11,22 @@ const w = (company: string) => ({ type: "work" as const, company });
 
 export const skillGroups: SkillGroup[] = [
   {
+    domain: "Python & Backend Engineering",
+    summary: "Python services, typed REST APIs, microservices and asynchronous processing.",
+    skills: [
+      { name: "Python", evidence: [w("Gap Inc."), w("Grafikos"), p("smart-search"), p("loan-eligibility-scoring-api"), p("realtime-notification-service"), p("photo-video-sharing-api")] },
+      { name: "FastAPI", evidence: [p("smart-search"), p("loan-eligibility-scoring-api"), p("realtime-notification-service"), p("photo-video-sharing-api")] },
+      { name: "Pydantic", evidence: [p("smart-search"), p("loan-eligibility-scoring-api")] },
+      { name: "Node.js", evidence: [w("Gap Inc."), w("Grafikos"), p("realtime-notification-service")] },
+      { name: "Express.js", evidence: [w("Gap Inc."), w("Grafikos"), p("realtime-notification-service")] },
+      { name: "REST APIs", evidence: [w("Gap Inc."), w("Grafikos"), p("smart-search")] },
+      { name: "Event-driven architecture", evidence: [p("realtime-notification-service")] },
+      { name: "Microservices", evidence: [w("Gap Inc.")] },
+      { name: "Python automation & data processing scripts", evidence: [w("Gap Inc."), w("Grafikos")] },
+      { name: "Auth & RBAC", evidence: [w("Gap Inc.")] },
+    ],
+  },
+  {
     domain: "Generative AI & LLM Engineering",
     summary: "Putting models behind contracts: structured outputs, validation, failover and measurement.",
     skills: [
@@ -24,21 +40,6 @@ export const skillGroups: SkillGroup[] = [
       { name: "Rule + LLM hybrid routing", evidence: [p("smart-search")] },
       { name: "Retrieval-augmented generation (RAG)", evidence: [w("Gap Inc.")] },
       { name: "Vector embeddings & Pinecone retrieval", evidence: [w("Gap Inc.")] },
-    ],
-  },
-  {
-    domain: "Backend Engineering",
-    summary: "Typed APIs, service boundaries and asynchronous processing.",
-    skills: [
-      { name: "Python", evidence: [w("Grafikos"), p("smart-search"), p("loan-eligibility-scoring-api"), p("realtime-notification-service"), p("photo-video-sharing-api")] },
-      { name: "FastAPI", evidence: [p("smart-search"), p("loan-eligibility-scoring-api"), p("realtime-notification-service"), p("photo-video-sharing-api")] },
-      { name: "Pydantic", evidence: [p("smart-search"), p("loan-eligibility-scoring-api")] },
-      { name: "Node.js", evidence: [w("Gap Inc."), w("Grafikos"), p("realtime-notification-service")] },
-      { name: "Express.js", evidence: [w("Gap Inc."), w("Grafikos"), p("realtime-notification-service")] },
-      { name: "REST APIs", evidence: [w("Gap Inc."), w("Grafikos"), p("smart-search")] },
-      { name: "Event-driven architecture", evidence: [p("realtime-notification-service")] },
-      { name: "Microservices", evidence: [w("Gap Inc.")] },
-      { name: "Auth & RBAC", evidence: [w("Gap Inc.")] },
     ],
   },
   {
@@ -79,12 +80,14 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    domain: "Cloud & Developer Tools",
-    summary: "Containerized, testable, versioned.",
+    domain: "Cloud, DevOps & Testing",
+    summary: "Containerized, tested with pytest, shipped through CI/CD.",
     skills: [
       { name: "Docker & Docker Compose", evidence: [w("Gap Inc."), p("loan-eligibility-scoring-api"), p("realtime-notification-service")] },
       { name: "AWS EC2", evidence: [p("loan-eligibility-scoring-api")] },
       { name: "Git & GitHub", evidence: [w("Gap Inc."), w("Grafikos"), p("smart-search")] },
+      { name: "pytest", evidence: [w("Gap Inc."), p("loan-eligibility-scoring-api")] },
+      { name: "Debugging, root-cause analysis & production support", evidence: [w("Gap Inc."), w("Grafikos")] },
       { name: "Unit & integration testing", evidence: [w("Gap Inc."), w("Grafikos"), p("loan-eligibility-scoring-api"), p("smart-search")] },
       { name: "OpenAPI / Swagger", evidence: [p("smart-search"), p("loan-eligibility-scoring-api")] },
       { name: "CI/CD with Jenkins", evidence: [w("Gap Inc.")] },

@@ -10,7 +10,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} · Software Engineer, Generative AI & LLM Applications`,
+    default: `${site.name} · Python Developer & Backend Engineer`,
     template: `%s · ${site.name}`,
   },
   description: site.description,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
     siteName: site.name,
-    title: `${site.name} · Software Engineer, Generative AI & LLM Applications`,
+    title: `${site.name} · Python Developer & Backend Engineer`,
     description: site.description,
     locale: "en_US",
   },
@@ -52,7 +52,7 @@ const personJsonLd = {
     { "@type": "CollegeOrUniversity", name: "Sacred Heart University" },
     { "@type": "CollegeOrUniversity", name: "St. Martin's Engineering College" },
   ],
-  knowsAbout: ["Generative AI", "Large language models", "FastAPI", "React", "Node.js", "PostgreSQL"],
+  knowsAbout: ["Python", "FastAPI", "REST APIs", "Microservices", "PostgreSQL", "AWS", "Docker", "pytest", "Generative AI"],
   sameAs: [site.github, site.linkedin].filter(Boolean),
 };
 
