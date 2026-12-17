@@ -29,11 +29,11 @@ export function Hero() {
         <div>
           <p className="inline-flex items-center gap-2 rounded-full border border-line bg-elev/60 px-3 py-1 text-xs text-muted">
             <span className="size-1.5 rounded-full bg-ok" aria-hidden />
-            Open to Python, backend & full-stack roles
+            Open to full-stack, Python & generative AI roles
           </p>
           <h1 className="mt-6 text-[2.4rem] leading-[1.05] font-semibold tracking-[-0.03em] text-balance sm:text-5xl lg:text-[3.3rem]">
-            Reliable Python Backends.{" "}
-            <span className="block text-muted">Clean APIs. Practical AI.</span>
+            Full-Stack Apps. Reliable APIs.{" "}
+            <span className="block text-muted">Practical Generative AI.</span>
           </h1>
           <p className="mt-6 max-w-xl text-[1.02rem] leading-relaxed text-pretty text-muted">{site.intro}</p>
 

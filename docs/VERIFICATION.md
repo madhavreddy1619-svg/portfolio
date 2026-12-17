@@ -4,7 +4,7 @@
 
 | Source | Access | Used for |
 | --- | --- | --- |
-| Resume (`Madhav_Reddy_Full_Stack_Engineer`, provided Dec 2026) | ✅ Read in full | Experience, dates, metrics (4+ yrs, 10+ apps, 50+ defects, ~30% fewer revision cycles), education, coursework, certification, skills |
+| Resume (`Madhav_Reddy_Achyuraa_Updated_Resume`, provided Dec 17, 2026) | ✅ Read in full | Experience, dates, metrics (4+ yrs, 10+ apps, 50+ defects, ~30% fewer revision cycles), education, coursework, certification, skills |
 | GitHub repositories (4 featured, all branches) | ✅ Cloned and read: README, source, tests, eval data | Case studies, architecture, skills evidence |
 | GitHub profile repository list | ⚠️ Not accessible from the build environment | Could not review “other repositories”. No additional projects were added |
 | LinkedIn profile | ⚠️ Blocked for automated access | Only the URL is used. Nothing on the site is sourced from LinkedIn |
@@ -30,3 +30,9 @@
 - Gap RAG / Pinecone work is described as contributions to an existing assistant, as the resume words it.
 - In the site's PDF copy, the resume's "Portfolio" link was changed from a per-deployment Vercel URL to the production URL.
 - The resume's LinkedIn link (`madhav-reddy-gundaram-123360394`) differs from the one on the site (`madhav-g-123360394`). LinkedIn blocks automated checks, so the site still uses the link that was provided earlier.
+
+## Resume update (Dec 17, 2026)
+- Positioning, intro, experience, skills and the downloadable PDF now follow `Madhav_Reddy_Achyuraa_Updated_Resume.pdf` (Full Stack Software Engineer | Python | Generative AI | REST APIs | AWS).
+- The site now uses the LinkedIn URL from this resume (`madhav-reddy-gundaram-123360394`), replacing `madhav-g-123360394`. LinkedIn blocks automated checks, so confirm it opens your profile.
+- Project case studies and live demo links are unchanged; the resume's project bullets already match them.
+- The resume says Smart Search was containerized and deployed on AWS EC2. The case study doesn't cover that, so skills evidence for Docker and AWS EC2 still points only to the loan and notification projects.
