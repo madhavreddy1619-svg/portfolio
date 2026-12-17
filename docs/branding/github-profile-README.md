@@ -32,4 +32,4 @@ I build web applications end to end (React, TypeScript, Node.js, Python/FastAPI,
 
 #### Elsewhere
 
-[Portfolio](https://portfolio-kappa-ashen-81.vercel.app) · [LinkedIn](https://www.linkedin.com/in/madhav-g-123360394/) · [Resume](https://portfolio-kappa-ashen-81.vercel.app/resume/Madhav-Reddy-Gundaram-Resume.pdf)
+[Portfolio](https://portfolio-kappa-ashen-81.vercel.app) · [LinkedIn](https://www.linkedin.com/in/madhav-reddy-gundaram-123360394/) · [Resume](https://portfolio-kappa-ashen-81.vercel.app/resume/Madhav-Reddy-Gundaram-Resume.pdf)

@@ -10,7 +10,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} · Python Developer & Backend Engineer`,
+    default: `${site.name} · Full Stack Software Engineer`,
     template: `%s · ${site.name}`,
   },
   description: site.description,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     type: "website",
     url: "/",
     siteName: site.name,
-    title: `${site.name} · Python Developer & Backend Engineer`,
+    title: `${site.name} · Full Stack Software Engineer`,
     description: site.description,
     locale: "en_US",
   },

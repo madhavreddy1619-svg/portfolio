@@ -2,7 +2,7 @@ import type { ExperienceItem } from "./types";
 
 /**
  * Professional employment only. Independent projects live in projects.ts.
- * Source of truth: resume (Madhav_Reddy_Capgemini_Python_Final, Dec 2026).
+ * Source of truth: resume (Madhav_Reddy_Achyuraa_Updated_Resume, Dec 2026).
  * Phrasing is deliberately scoped to contributions on existing systems.
  */
 export const experience: ExperienceItem[] = [
@@ -12,17 +12,18 @@ export const experience: ExperienceItem[] = [
     employmentType: "Contract",
     period: "Nov 2024 – Present",
     summary:
-      "Python backend services, REST APIs and microservices behind Gap’s enterprise retail workflows (catalog, inventory, pricing and orders), working with architects, QA and DevOps in an Agile/Scrum team.",
+      "React/TypeScript retail applications, Node.js/Express and Python services, and contributions to an LLM-powered customer-support assistant behind Gap’s catalog, inventory, pricing and order workflows, working with architects, QA, business analysts and DevOps in an Agile/Scrum team.",
     highlights: [
-      "Enhance and maintain Python-based backend services and REST APIs supporting enterprise retail business workflows.",
-      "Update Node.js/Express REST APIs for catalog, inventory, pricing and orders; optimize SQL joins, indexes and stored procedures across PostgreSQL, MySQL and SQL Server.",
-      "Integrate Python services with PostgreSQL and existing microservices, improving JSON request/response handling, input validation and exception handling.",
-      "Write automated unit and integration tests with Python and pytest; support code reviews, Jenkins CI/CD builds and Docker releases.",
-      "Debug Python applications and resolve API integration failures and data inconsistencies using application logs and root-cause analysis.",
-      "Develop Python utility scripts for data validation, batch processing and operational automation, streamlining recurring support tasks.",
-      "Maintain React/TypeScript components and authentication and authorization workflows.",
+      "Enhance existing React/TypeScript retail applications and Node.js/Express REST APIs for catalog, inventory, pricing and order processing workflows.",
+      "Maintain Python backend services and PostgreSQL integrations; develop utility scripts for data validation, batch processing and operational automation.",
+      "Refine frontend-backend and third-party API integrations, improving request/response handling, input validation, exception handling, authentication and RBAC.",
+      "Optimize SQL queries, joins, indexes and stored procedures across PostgreSQL, MySQL and SQL Server; support MongoDB workflows.",
+      "Contribute to enhancements of an LLM-powered customer-support assistant using RAG, document ingestion, chunking, embeddings and Pinecone retrieval.",
+      "Support multi-stage LLM workflows for query processing, vector search, response generation and human-in-the-loop escalation.",
+      "Troubleshoot application, API and database issues using logs and root-cause analysis; contribute to unit/integration testing, code reviews and CI/CD releases.",
+      "Collaborate with architects, QA, business analysts and DevOps teams in Agile/Scrum delivery, Jenkins builds and Docker releases.",
     ],
-    stack: ["Python", "pytest", "Node.js", "Express", "PostgreSQL", "MySQL", "SQL Server", "React", "TypeScript", "Jenkins", "Docker"],
+    stack: ["React", "TypeScript", "Node.js", "Express", "Python", "PostgreSQL", "MySQL", "SQL Server", "MongoDB", "RAG", "Pinecone", "Jenkins", "Docker"],
   },
   {
     company: "Grafikos",
@@ -30,13 +31,13 @@ export const experience: ExperienceItem[] = [
     period: "Aug 2022 – Aug 2024",
     location: "Chennai, India",
     summary:
-      "Built Node.js/Express REST endpoints and React/TypeScript features across 10+ client-facing web applications, plus Python automation for release preparation.",
+      "Delivered React/TypeScript features and Node.js REST services across 10+ client-facing applications, with hands-on testing, defect triage and Python release automation.",
     highlights: [
-      "Built Node.js/Express REST endpoints and React/TypeScript features across 10+ client-facing web applications.",
-      "Developed Python automation scripts for asset optimization and batch processing, using internal REST APIs to streamline repeatable client release preparation.",
-      "Integrated backend REST APIs and JSON data contracts with client-facing web applications, handling API errors and asynchronous data fetching.",
-      "Resolved 50+ production defects through API troubleshooting, root-cause analysis, debugging and regression testing.",
-      "Wrote unit, integration and end-to-end tests; took part in Git-based code reviews, Agile delivery and release coordination.",
+      "Triaged and resolved 50+ production defects through API troubleshooting, debugging, root-cause analysis and post-fix regression testing.",
+      "Developed and executed unit, integration and end-to-end test cases for UI and REST APIs, including happy-path, error and edge-case scenarios.",
+      "Delivered React/TypeScript features and Node.js REST services across 10+ client-facing applications; documented APIs and supported system integration.",
+      "Automated asset optimization, batch processing and release preparation using Python scripts and internal REST APIs.",
+      "Participated in defect triage, code reviews and release coordination; clarified requirements with product managers, designers and stakeholders.",
     ],
     stack: ["React", "TypeScript", "Node.js", "Express", "Python", "REST APIs", "Git"],
   },
